@@ -149,3 +149,162 @@
     box-shadow: inset 9px 0 6px -1px rgb(0 0 0 / 0.02);
   }
 }
+
+/* ═══════════════════════════════════════════════
+   DARK THEME OVERRIDES — AI Content Creator
+   ═══════════════════════════════════════════════ */
+
+/* Force dark background on entire app */
+html, body {
+  background-color: #080B14 !important;
+  color: #e2e8f0 !important;
+}
+
+/* All text readable on dark background */
+body * {
+  color: #e2e8f0;
+}
+
+/* Chat scroll area */
+.flex-1 {
+  background-color: #080B14;
+}
+
+/* Message text — AI responses */
+[class*="prose"] p,
+[class*="prose"] li,
+[class*="prose"] span,
+[class*="prose"] h1,
+[class*="prose"] h2,
+[class*="prose"] h3,
+[class*="prose"] strong,
+[class*="prose"] em {
+  color: #e2e8f0 !important;
+}
+
+/* Message bubbles background */
+[class*="message"],
+[class*="Message"] {
+  background-color: #0f1220 !important;
+  border-color: rgba(99, 102, 241, 0.15) !important;
+}
+
+/* User message bubble */
+[class*="human"],
+[class*="Human"],
+[class*="user-message"] {
+  background-color: #1e1b4b !important;
+  color: #ffffff !important;
+}
+
+/* AI message bubble */
+[class*="assistant"],
+[class*="Assistant"],
+[class*="ai-message"] {
+  background-color: #0f1220 !important;
+  color: #e2e8f0 !important;
+}
+
+/* Input textarea */
+textarea {
+  background-color: #0f1220 !important;
+  color: #e2e8f0 !important;
+  border: 1px solid rgba(99, 102, 241, 0.3) !important;
+  border-radius: 12px !important;
+}
+
+textarea:focus {
+  border-color: rgba(99, 102, 241, 0.6) !important;
+  outline: none !important;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.1) !important;
+}
+
+textarea::placeholder {
+  color: #475569 !important;
+}
+
+/* Bottom input bar */
+[class*="input-area"],
+[class*="inputArea"],
+[class*="chat-input"],
+form {
+  background-color: #0a0d17 !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+/* Send button */
+button[type="submit"] {
+  background-color: #6366f1 !important;
+  color: white !important;
+  border-radius: 8px !important;
+  transition: background-color 0.2s !important;
+}
+
+button[type="submit"]:hover {
+  background-color: #4f46e5 !important;
+}
+
+/* Code blocks */
+code {
+  background-color: #1e293b !important;
+  color: #a5b4fc !important;
+  padding: 2px 6px !important;
+  border-radius: 4px !important;
+  font-size: 0.875em !important;
+}
+
+pre {
+  background-color: #0f1220 !important;
+  border: 1px solid rgba(99, 102, 241, 0.2) !important;
+  border-radius: 8px !important;
+  padding: 16px !important;
+}
+
+pre code {
+  background-color: transparent !important;
+  color: #a5b4fc !important;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080B14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Links */
+a {
+  color: #818cf8 !important;
+}
+
+a:hover {
+  color: #a5b4fc !important;
+}
+
+/* Buttons general */
+button {
+  transition: all 0.2s ease !important;
+}
+
+/* Any white/light backgrounds inside chat */
+[class*="bg-white"],
+[class*="bg-gray-50"],
+[class*="bg-gray-100"] {
+  background-color: #0f1220 !important;
+}
+
+/* Borders */
+[class*="border"] {
+  border-color: rgba(255, 255, 255, 0.06) !important;
+}

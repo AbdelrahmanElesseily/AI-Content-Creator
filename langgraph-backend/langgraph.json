@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "idea_explorer": "./agent.py:idea_explorer_graph",
+    "script_writer": "./agent.py:script_writer_graph"
+  },
+  "env": ".env"
+}
