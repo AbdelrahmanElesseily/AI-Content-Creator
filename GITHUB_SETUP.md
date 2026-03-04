@@ -29,6 +29,7 @@ Replace `YOUR-USERNAME` with your actual GitHub username.
 Open PowerShell or Command Prompt in your project directory and run these commands:
 
 ### First time setup only:
+
 ```bash
 # Check if git is already initialized
 git status
@@ -53,6 +54,7 @@ git push -u origin main
 ```
 
 ### If git is already initialized:
+
 ```bash
 # Update the remote origin to your GitHub
 git remote set-url origin https://github.com/YOUR-USERNAME/AI-Content-Creator.git
@@ -81,24 +83,29 @@ git push -u origin main
 On GitHub, go to your repository **Settings** and configure:
 
 ### General
+
 - Description: "AI Content Creator - AI-powered trending topic discovery and script generation"
 - Website: Leave blank or add your deployed URL
 - Topics: Add `ai`, `content-creation`, `script-generator`, `langgraph`, `nextjs`
 
 ### Visibility
+
 - Choose Public or Private based on your preference
 
 ### Enable Issues & Discussions (Optional)
+
 - Useful if you want to accept contributions
 
 ## Important Notes
 
 ⚠️ **Environment Variables**
+
 - Never commit files containing API keys
 - `.env` files are automatically ignored by `.gitignore`
 - Users will need to create their own `.env` file from `.env.example`
 
 ✅ **First time setup**
+
 1. `.env.example` file is included for reference
 2. Users should copy it to `.env` and add their own keys
 3. The actual `.env` file is not tracked by git
@@ -119,7 +126,9 @@ git push
 ## Troubleshooting
 
 ### Authentication Issues
+
 If you get a "Permission denied" error:
+
 1. Make sure you're logged into GitHub
 2. Use **Personal Access Token** instead of password:
    - Go to GitHub Settings > Developer settings > Personal access tokens
@@ -127,6 +136,7 @@ If you get a "Permission denied" error:
    - Use the token as your password
 
 ### Remote Already Exists
+
 ```bash
 # If you get "remote origin already exists" error:
 git remote remove origin
@@ -134,6 +144,7 @@ git remote add origin https://github.com/YOUR-USERNAME/AI-Content-Creator.git
 ```
 
 ### Clear Local Changes
+
 ```bash
 # To start fresh (be careful!)
 git reset --hard

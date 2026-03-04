@@ -3,13 +3,15 @@
 Quick start guide to get the AI Content Creator running locally.
 
 ## Prerequisites
-- Node.js 18+ 
+
+- Node.js 18+
 - Python 3.8+
 - Git
 
 ## Quick Setup (5 minutes)
 
 ### 1. Clone or Open Project
+
 ```bash
 cd AI-Content-Creator
 ```
@@ -17,13 +19,15 @@ cd AI-Content-Creator
 ### 2. Get API Keys (1 minute)
 
 **Get Groq API Key:**
+
 - Visit: https://console.groq.com
 - Sign up/Log in
 - Copy your API key
 
 **Get Tavily API Key:**
+
 - Visit: https://tavily.com
-- Sign up/Log in  
+- Sign up/Log in
 - Copy your API key
 
 ### 3. Setup Backend
@@ -65,6 +69,7 @@ pnpm install
 ## Running the Application
 
 ### Terminal 1 - Start Backend
+
 ```bash
 cd langgraph-backend
 
@@ -82,6 +87,7 @@ python agent.py
 **Backend will start at:** `http://localhost:8000`
 
 ### Terminal 2 - Start Frontend
+
 ```bash
 # From project root
 pnpm dev
@@ -93,12 +99,14 @@ pnpm dev
 ## Using the Application
 
 ### 1. Discover Ideas
+
 - Go to Idea Explorer tab
 - Enter a topic you're interested in (e.g., "AI trends", "fitness hacks")
 - Browse trending topics
 - Click "Use idea" on any topic
 
 ### 2. Generate Script
+
 - Topic automatically transfers to Script Generator
 - Choose script type (YouTube, Podcast, etc.)
 - Select duration and tone
@@ -107,32 +115,37 @@ pnpm dev
 
 ## File Locations
 
-| Component | File | Purpose |
-|-----------|------|---------|
-| Idea Explorer | `langgraph-backend/agent.py` | Trend search agent |
+| Component     | File                         | Purpose                 |
+| ------------- | ---------------------------- | ----------------------- |
+| Idea Explorer | `langgraph-backend/agent.py` | Trend search agent      |
 | Script Writer | `langgraph-backend/agent.py` | Script generation agent |
-| Frontend | `src/app/page.tsx` | Main UI |
-| API Keys | `langgraph-backend/.env` | Your credentials |
+| Frontend      | `src/app/page.tsx`           | Main UI                 |
+| API Keys      | `langgraph-backend/.env`     | Your credentials        |
 
 ## Troubleshooting
 
 ### "ModuleNotFoundError: No module named 'langgraph'"
+
 ```bash
 # Make sure you're in the virtual environment and installed packages:
 python -m pip install -r requirements.txt
 ```
 
 ### "NEXT_PUBLIC_API_URL not set"
+
 - Create `.env.local` in project root
 - Add: `NEXT_PUBLIC_API_URL=http://localhost:8000`
 
 ### "API key not found"
+
 - Check `.env` file in `langgraph-backend/` directory
 - Add your actual API keys (not placeholders)
 - Restart the backend
 
 ### Port already in use
+
 Backend on different port:
+
 ```bash
 python agent.py --port 8001
 ```

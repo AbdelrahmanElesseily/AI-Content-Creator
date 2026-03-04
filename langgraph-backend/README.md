@@ -5,12 +5,14 @@ AI agents for content creation powered by LangGraph and LLMs.
 ## Overview
 
 This backend contains two main agents:
+
 1. **Idea Explorer** - Discovers trending topics using Tavily search
 2. **Script Writer** - Generates professional scripts using Groq LLM
 
 ## Setup
 
 ### Prerequisites
+
 - Python 3.8+
 - Virtual environment
 
@@ -54,12 +56,14 @@ Backend runs on: `http://localhost:8000`
 ## Agents
 
 ### Idea Explorer
+
 - Uses Tavily API for real-time web search
 - Extracts trending topics
 - Summarizes for script generation
 - Returns top 5 results
 
 ### Script Writer
+
 - Uses Groq LLaMA 3.3 70B model
 - Generates professional scripts
 - Supports multiple formats (YouTube, Podcast, etc.)
@@ -77,6 +81,7 @@ Backend runs on: `http://localhost:8000`
 ## API Keys
 
 Get free API keys from:
+
 - **Groq**: https://console.groq.com
 - **Tavily**: https://tavily.com
 
